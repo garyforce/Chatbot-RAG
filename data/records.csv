@@ -1,0 +1,19 @@
+session_id,timestamp,name,email,income,consent_collected
+7a158bd9-0cd1-4851-b0f9-5313d2156ef0,2025-11-12T01:54:13.125028,Chris,chrisbentson8@gmail.com,200k,False
+95c62c09-79d5-476f-a8f1-9513988fb2d0,2025-11-12T01:50:33.462545,Chris,chrisbentson8@gmail.com,200k,False
+44900480-c435-493e-ab52-3d7a12c0bf80,2025-11-08T17:31:12.386394,George,george@gmail.com,200k,False
+071cab8f-5803-4435-b25b-1fe41ac48c9a,2025-11-08T17:17:50.442216,"Kevin
+email:","my name is Kevin
+email: Kevin222@gmail.com
+income 75k","my name is Kevin
+email: Kevin222@gmail.com
+income 75k",False
+3c7c96fb-d728-4f44-b47b-23340e92804c,2025-11-08T02:25:22.249069,,my email id is mike@gmail.com,my income Is 155k,False
+17485106-aac5-405f-9df2-68cc797938cd,2025-11-06T18:52:50.153872,will,my email id is jane@gmail.com,my income 120k,False
+ca4982cb-743a-4890-837e-bc693f0f6ac5,2025-11-06T17:27:07.750876,David,my email id is acd@gmail.com,my income is 150 k,False
+0c315907-da46-4aaa-a0ed-4f0d6fcd3bf3,2025-11-06T17:23:23.455261,jack,my email id is mbekkam5@gmail.com,,False
+0a0045ee-74df-4fd6-95fc-60c098df473f,2025-11-06T17:15:02.288497,Sarah,mbekkam5@gmail.com,100k,False
+a3d8f4ea-ec48-41c2-bd58-7cfb38d54fcc,2025-11-06T17:10:13.247809,interested,,,False
+70df5657-1780-461a-9a69-e2217b7964ac,2025-11-06T17:07:19.294422,cha,,,False
+a602c00a-c9a5-4e3b-b8c8-12047ed85819,2025-11-06T17:05:48.816973,chat,my email id is chatchat5402@gmail.com,,False
+9ea9ea37-6ff2-4b90-9048-f14e041073a5,2025-11-06T16:30:23.581515,john,my email id Is chatchat5402@gmail.com,,False

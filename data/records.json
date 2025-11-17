@@ -1,0 +1,90 @@
+[
+  {
+    "session_id": "44900480-c435-493e-ab52-3d7a12c0bf80",
+    "timestamp": "2025-11-08T17:31:12.386394",
+    "name": "George",
+    "email": "george@gmail.com",
+    "income": "200k",
+    "consent_collected": false
+  },
+  {
+    "session_id": "071cab8f-5803-4435-b25b-1fe41ac48c9a",
+    "timestamp": "2025-11-08T17:17:50.442216",
+    "name": "Kevin\nemail:",
+    "email": "my name is Kevin\nemail: Kevin222@gmail.com\nincome 75k",
+    "income": "my name is Kevin\nemail: Kevin222@gmail.com\nincome 75k",
+    "consent_collected": false
+  },
+  {
+    "session_id": "3c7c96fb-d728-4f44-b47b-23340e92804c",
+    "timestamp": "2025-11-08T02:25:22.249069",
+    "name": null,
+    "email": "my email id is mike@gmail.com",
+    "income": "my income Is 155k",
+    "consent_collected": false
+  },
+  {
+    "session_id": "17485106-aac5-405f-9df2-68cc797938cd",
+    "timestamp": "2025-11-06T18:52:50.153872",
+    "name": "will",
+    "email": "my email id is jane@gmail.com",
+    "income": "my income 120k",
+    "consent_collected": false
+  },
+  {
+    "session_id": "ca4982cb-743a-4890-837e-bc693f0f6ac5",
+    "timestamp": "2025-11-06T17:27:07.750876",
+    "name": "David",
+    "email": "my email id is acd@gmail.com",
+    "income": "my income is 150 k",
+    "consent_collected": false
+  },
+  {
+    "session_id": "0c315907-da46-4aaa-a0ed-4f0d6fcd3bf3",
+    "timestamp": "2025-11-06T17:23:23.455261",
+    "name": "jack",
+    "email": "my email id is mbekkam5@gmail.com",
+    "income": null,
+    "consent_collected": false
+  },
+  {
+    "session_id": "0a0045ee-74df-4fd6-95fc-60c098df473f",
+    "timestamp": "2025-11-06T17:15:02.288497",
+    "name": "Sarah",
+    "email": "mbekkam5@gmail.com",
+    "income": "100k",
+    "consent_collected": false
+  },
+  {
+    "session_id": "a3d8f4ea-ec48-41c2-bd58-7cfb38d54fcc",
+    "timestamp": "2025-11-06T17:10:13.247809",
+    "name": "interested",
+    "email": null,
+    "income": null,
+    "consent_collected": false
+  },
+  {
+    "session_id": "70df5657-1780-461a-9a69-e2217b7964ac",
+    "timestamp": "2025-11-06T17:07:19.294422",
+    "name": "cha",
+    "email": null,
+    "income": null,
+    "consent_collected": false
+  },
+  {
+    "session_id": "a602c00a-c9a5-4e3b-b8c8-12047ed85819",
+    "timestamp": "2025-11-06T17:05:48.816973",
+    "name": "chat",
+    "email": "my email id is chatchat5402@gmail.com",
+    "income": null,
+    "consent_collected": false
+  },
+  {
+    "session_id": "9ea9ea37-6ff2-4b90-9048-f14e041073a5",
+    "timestamp": "2025-11-06T16:30:23.581515",
+    "name": "john",
+    "email": "my email id Is chatchat5402@gmail.com",
+    "income": null,
+    "consent_collected": false
+  }
+]

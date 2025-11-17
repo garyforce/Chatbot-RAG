@@ -1,0 +1,13 @@
+streamlit
+openai>=1.0.0
+tiktoken
+faiss-cpu
+pypdf
+python-docx
+python-dotenv
+SQLAlchemy
+requests
+chardet
+langchain
+langchain-huggingface
+sentence-transformers
